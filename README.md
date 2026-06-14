@@ -27,8 +27,8 @@ recipe_project/
 ⚙️ Setup & Installation
 
 bash# 1. Clone the repository
-git clone https://github.com/yourusername/recipe-management-api.git
-cd recipe-management-api
+git clone https://github.com/G-Nishanthi21/receipe-management.git
+cd receipe-management
 
 # 2. Create virtual environment
 python -m venv venv
